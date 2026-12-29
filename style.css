@@ -1,0 +1,32 @@
+:root{--ink:#08213f;--blue:#0b4fd8;--sun:#ffc62e;--paper:#fff;--mist:#eef4fb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:1.0625rem/1.6 Archivo,Arial,sans-serif;color:var(--ink);background:var(--paper)}
+.wrap{width:min(1100px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3,.brand{font-stretch:125%;line-height:1.1}h1{font-size:clamp(2.6rem,6.5vw,5rem);font-weight:800;margin:0 0 1rem}h2{font-size:clamp(1.6rem,3.5vw,2.4rem);margin:0 0 1.5rem}h3{font-size:1.2rem;margin:0 0 .4rem}
+header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}.brand{font-size:1.5rem;font-weight:800;color:var(--blue);text-decoration:none}
+nav{display:flex;gap:1.5rem}nav a{color:var(--ink);text-decoration:none}
+.btn{display:inline-block;border:0;background:var(--sun);color:var(--ink);font:700 1rem Archivo,Arial,sans-serif;padding:.9rem 1.4rem;border-radius:6px;cursor:pointer;text-decoration:none}
+:focus-visible{outline:3px solid #ff6a00;outline-offset:3px}
+.hero{background:var(--blue);color:#fff}.hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:3rem;align-items:center;padding:4rem 0}
+.picker{background:#fff;color:var(--ink);padding:1.75rem;border-radius:14px}.picker h2{font-size:1.4rem}.picker .btn{width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.25rem}.chips button{font:inherit;min-height:44px;padding:.4rem .9rem;border:2px solid #c7d6ec;background:#fff;color:var(--ink);border-radius:99px;cursor:pointer}.chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+section{scroll-margin-top:1rem}section.wrap{padding:4rem 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;list-style:none;padding:0;margin:0}
+#services article{border-top:5px solid var(--blue);padding-top:1rem}.grid p{margin:0}
+.dark{background:var(--ink);color:#fff;padding:4rem 0}.dark h3{color:var(--sun)}
+figure{margin:0;background:var(--mist);padding:1.5rem;border-radius:14px}blockquote{margin:0 0 1rem;font-size:1.2rem}
+.days{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0}.days li{background:var(--mist);padding:.8rem 1.2rem;font-weight:700;border-radius:6px}.days .today{background:var(--blue);color:#fff}.days .off{background:none;border:2px dashed #b8c6da;font-weight:400}
+.cta{background:var(--sun);padding:4rem 0}.cta .btn{background:var(--ink);color:#fff}
+footer{padding:2rem 0}
+@media(max-width:800px){.hero .wrap,.grid{grid-template-columns:1fr}.hero .wrap{padding:2.5rem 0;gap:2rem}nav{display:none}}
+.hero{background:linear-gradient(90deg,rgba(8,33,63,.93),rgba(11,79,216,.7)),url('https://images.unsplash.com/photo-1676210134188-4c05dd172f89?auto=format&fit=crop&w=1800&q=70') center/cover,var(--blue)}
+.photo{width:100%;height:340px;object-fit:cover;border-radius:14px;margin-top:2rem;background:var(--mist)}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:3rem 2rem}.project{min-width:0}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:14px;background:var(--mist)}.strip img{flex:0 0 100%;width:100%;height:300px;object-fit:cover;scroll-snap-align:start}
+.arrows{display:flex;gap:.5rem;justify-content:flex-end;margin:.5rem 0}.arrows button{width:44px;height:44px;font-size:1.5rem;border:2px solid #c7d6ec;background:#fff;border-radius:99px;cursor:pointer}
+a{color:var(--blue)}.sample{background:var(--mist);padding:.8rem 1rem;border-left:5px solid var(--sun)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:1rem}.gallery img{width:100%;height:280px;object-fit:cover;border-radius:10px;display:block}
+@media(max-width:800px){.projects{grid-template-columns:1fr}header{flex-wrap:wrap}nav{display:flex;order:3;width:100%;justify-content:space-between;gap:.5rem;font-size:.95rem}}
+.actions{display:flex;gap:.6rem}.call{background:#fff;border:2px solid var(--ink);padding:.75rem 1.1rem;white-space:nowrap}
+.cta a{color:var(--ink);font-weight:700}.socials{display:flex;flex-wrap:wrap;gap:1.25rem}.socials a{display:inline-block;padding:.5rem 0}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem}footer a{color:var(--blue)}
+@media(max-width:600px){.call span{display:none}.actions .btn{padding:.65rem .8rem;font-size:.9rem}header{gap:.6rem}}
