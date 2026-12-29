@@ -8,7 +8,7 @@ const PHOTOS = {
   valves: [u('1748442001865-5583ec02ae22'), 'Inspecting pipes and valves'],
   tools: [u('1771122453274-d3270e73cf94'), 'Tool bag'],
   drain: [u('1779518083245-bb0397ac17f9'), 'Worker repairing a manhole cover'],
-  dig: [u('images/profile.jpg'), 'Digging beside a foundation wall']
+  dig: [('images/profile.jpg'), 'Digging beside a foundation wall']
 };
 const PROJECTS = [
   { id: 'water-heater', title: 'Water heater replacement', summary: 'An old, unreliable heater swapped for a new unit.', photos: ['heater','valves','tools'],
